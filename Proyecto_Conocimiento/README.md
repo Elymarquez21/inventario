@@ -130,3 +130,5 @@ Antes de entregar, verifica estos escenarios:
 - Consola del navegador: **F12 → Console**
 - Depuración paso a paso: **F12 → Sources → establecer breakpoints**
 - Enunciado completo y rúbrica: `ENUNCIADO_RUBRICA.md`
+
+https://youtu.be/HbKFMtCLrrk
